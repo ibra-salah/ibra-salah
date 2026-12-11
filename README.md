@@ -58,11 +58,11 @@ I build full-stack websites, online stores and admin dashboards that load fast �
 | Project | What it is | Stack |
 | --- | --- | --- |
 | **[Al Hendawy Store](https://elhindawy-store.vercel.app/)** | Arabic RTL online store with WhatsApp ordering, bundles, search and a full admin dashboard | React · TypeScript · Supabase · PostgreSQL |
-| **[Code Nexus EG](https://codenexus-eg.com/)** · [code](https://github.com/ibra-salah/codenexus-eg) | Bilingual (EN/AR) company website with prerendered pages, full SEO and edge hosting | React · Vite · Cloudflare |
+| **[Code Nexus EG](https://codenexus-eg.com/)** | Bilingual (EN/AR) company website with prerendered pages, full SEO and edge hosting | React · Vite · Cloudflare |
 | **[BigBook One](https://bigbookone.com/)** | Academic platform with 2,500+ books and research papers for Master's and PhD students | React · TypeScript · Supabase · Node.js |
 | **[Ibra.Sec Portfolio](https://ibra-sec-portfolio.vercel.app)** | My personal portfolio — bilingual, dark/light, built for speed | React · Vite · Vercel |
 
-<sub>Some client projects live in private repositories.</sub>
+<sub>Source code for client projects is kept private.</sub>
 
 ## 📊 GitHub activity
 
